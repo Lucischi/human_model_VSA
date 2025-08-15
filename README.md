@@ -1,2 +1,2 @@
-# human_model_VSA
-Human-model comparison of Visual Social Attention (VSA) during help-and-hinder social interaction classification from videos.
+# Human_model_VSA
+This is the repository that contains source code for the paper: Exploring Human-Model Alignment in Visual Social Attention During Help-and-Hinder Social Interaction Classification.
